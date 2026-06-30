@@ -13,6 +13,7 @@ export default function Navbar() {
     <nav className="flex items-center justify-center pt-4 sm:pt-6 px-4 sm:px-8 gap-2 sm:gap-3">
       <NavLink
         to="/"
+        aria-label="Go to homepage"
         className="flex items-center justify-center rounded-full w-10 h-10 sm:w-11 sm:h-11 shrink-0"
         style={{ backgroundColor: '#EDEDED' }}
       >
