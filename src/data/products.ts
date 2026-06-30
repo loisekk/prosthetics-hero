@@ -14,7 +14,7 @@ export const PRODUCTS: Product[] = [
     shortDescription:
       'Lightweight, flexible prosthetic designed for daily use. Water-resistant and easy to maintain.',
     description:
-      'The Everyday Flex is our most popular prosthetic, designed for people who need a reliable, comfortable limb for daily activities. Made with medical-grade silicone and a flexible carbon fiber core, it moves naturally with your body. Water-resistant construction means you never have to worry about rain, spills, or洗澡.',
+      'The Everyday Flex is our most popular prosthetic, designed for people who need a reliable, comfortable limb for daily activities. Made with medical-grade silicone and a flexible carbon fiber core, it moves naturally with your body. Water-resistant construction means you never have to worry about rain, spills, or bathing.',
     price: '₹24,999',
     specs: [
       'Weight: 320g',
