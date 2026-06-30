@@ -10,6 +10,9 @@ function createSupabaseClient(): SupabaseClient | null {
     supabaseUrl === 'your-project-url-here' ||
     supabaseAnonKey === 'your-anon-key-here'
   ) {
+    console.warn(
+      '[Prosthetics Hero] Supabase credentials not configured. Forms will not work. Set VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY in .env.local'
+    )
     return null
   }
   return createClient(supabaseUrl, supabaseAnonKey)
